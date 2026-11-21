@@ -3,6 +3,7 @@ import { test, expect } from '@playwright/test';
 test.describe('Memory Match', () => {
   test.beforeEach(async ({ page }) => {
     await page.goto('/playground');
+    await page.locator('html[data-hydrated]').waitFor({ state: 'attached' });
   });
 
   test('game section is visible on load', async ({ page }) => {
@@ -45,6 +46,7 @@ test.describe('Memory Match', () => {
 test.describe('Sliding Puzzle', () => {
   test.beforeEach(async ({ page }) => {
     await page.goto('/playground');
+    await page.locator('html[data-hydrated]').waitFor({ state: 'attached' });
     await expect(page.locator('#game-sliding')).toBeVisible();
   });
 
@@ -81,6 +83,7 @@ test.describe('Sliding Puzzle', () => {
 test.describe('Whack-a-Bug', () => {
   test.beforeEach(async ({ page }) => {
     await page.goto('/playground');
+    await page.locator('html[data-hydrated]').waitFor({ state: 'attached' });
     await expect(page.locator('#game-whack')).toBeVisible();
   });
 
@@ -115,6 +118,7 @@ test.describe('Whack-a-Bug', () => {
 test.describe('Bug Runner and Asteroid Dodge', () => {
   test.beforeEach(async ({ page }) => {
     await page.goto('/playground');
+    await page.locator('html[data-hydrated]').waitFor({ state: 'attached' });
   });
 
   test('Bug Runner canvas is present with an accessible label', async ({ page }) => {

@@ -1,4 +1,5 @@
 <script>
+  import { onMount } from 'svelte';
   import '../app.css';
   import '@fortawesome/fontawesome-free/css/all.min.css';
   import Nav from '$lib/Nav.svelte';
@@ -6,6 +7,11 @@
   import Cursor from '$lib/Cursor.svelte';
 
   let { children } = $props();
+
+  // test hook: signals hydration to Playwright
+  onMount(() => {
+    document.documentElement.dataset.hydrated = 'true';
+  });
 </script>
 
 <svelte:head>
