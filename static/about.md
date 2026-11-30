@@ -8,7 +8,7 @@ Based in Maine, USA.
 
 ## Links
 
-- Portfolio: https://rishikulshreshtha.github.io/
+- Portfolio: https://rishikulshreshtha.com/
 - LinkedIn: https://www.linkedin.com/in/rishikulshreshtha/
 - GitHub: https://github.com/RishiKulshreshtha/
 - Drupal.org: https://www.drupal.org/u/rishikulshreshtha

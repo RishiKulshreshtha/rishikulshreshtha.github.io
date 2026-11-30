@@ -1,5 +1,5 @@
 // One setting for the canonical origin; change SITE_URL (or this default) when a custom domain is added
-const url = (process.env.SITE_URL || 'https://rishikulshreshtha.github.io').replace(/\/$/, '');
+const url = (process.env.SITE_URL || 'https://rishikulshreshtha.com').replace(/\/$/, '');
 
 export default {
   url,

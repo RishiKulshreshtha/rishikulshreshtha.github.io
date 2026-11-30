@@ -14,7 +14,7 @@ test.describe('Writing index', () => {
     await expect(page.locator('h1')).toHaveText('WRITING');
     await expect(page.locator(POST ? '.blog__card' : '.blog__empty').first()).toBeVisible();
     await expect(page.locator('meta[name="robots"]')).toHaveCount(0);
-    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://rishikulshreshtha.github.io/writing');
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://rishikulshreshtha.com/writing');
     await expect(page.locator('.comments')).toHaveCount(0);
   });
 
@@ -35,14 +35,14 @@ test.describe('Post page', () => {
   test('has h1, canonical, BlogPosting JSON-LD and cite box', async ({ page }) => {
     await page.goto(POST);
     await expect(page.locator('h1.post__title')).toBeVisible();
-    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `https://rishikulshreshtha.github.io${POST}`);
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `https://rishikulshreshtha.com${POST}`);
     await expect(page.locator('meta[name="robots"]')).toHaveCount(0);
     await expect(page.locator('meta[property="og:type"]')).toHaveAttribute('content', 'article');
     await expect(page.locator('meta[name="citation_title"]')).toHaveCount(1);
 
     const ld = JSON.parse(await page.locator('script[type="application/ld+json"]').first().textContent());
     expect(ld['@type']).toBe('BlogPosting');
-    expect(ld.author['@id']).toBe('https://rishikulshreshtha.github.io/#person');
+    expect(ld.author['@id']).toBe('https://rishikulshreshtha.com/#person');
 
     await expect(page.locator('.cite [data-cite="apa"]')).toContainText('Kulshreshtha, R.');
     await expect(page.locator('.cite [data-cite="bibtex"]')).toContainText('@online{');

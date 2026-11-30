@@ -21,11 +21,11 @@
   {
     "@context": "https://schema.org",
     "@type": "Person",
-    "@id": "https://rishikulshreshtha.github.io/#person",
+    "@id": "https://rishikulshreshtha.com/#person",
     "name": "Rishi Kulshreshtha",
     "jobTitle": "Senior Drupal Engineer",
-    "url": "https://rishikulshreshtha.github.io/",
-    "image": "https://rishikulshreshtha.github.io/img/profile.webp",
+    "url": "https://rishikulshreshtha.com/",
+    "image": "https://rishikulshreshtha.com/img/profile.webp",
     "worksFor": { "@type": "Organization", "name": "Redfin Solutions, LLC" },
     "knowsAbout": ["Drupal", "Web Accessibility", "WCAG", "Section 508", "AI-Ready Content", "PHP", "Open Source", "Web Development"],
     "sameAs": [

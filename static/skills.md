@@ -29,5 +29,5 @@
 
 ## Profile
 
-- Portfolio: https://rishikulshreshtha.github.io/
+- Portfolio: https://rishikulshreshtha.com/
 - Drupal.org: https://www.drupal.org/u/rishikulshreshtha

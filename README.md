@@ -2,7 +2,7 @@
 
 > Personal site: web accessibility & AI-readiness work, open-source Drupal modules, writing, talks — plus a footer-linked Playground of small arcade games.
 
-**[rishikulshreshtha.github.io](https://rishikulshreshtha.github.io/)**
+**[rishikulshreshtha.com](https://rishikulshreshtha.com/)**
 
 ---
 

@@ -1,7 +1,7 @@
 <script>
   let { title, description, path = '', noindex = false } = $props();
 
-  const siteUrl = 'https://rishikulshreshtha.github.io';
+  const siteUrl = 'https://rishikulshreshtha.com';
   const canonical = $derived(`${siteUrl}${path}`);
   const image = `${siteUrl}/img/profile.webp`;
 </script>

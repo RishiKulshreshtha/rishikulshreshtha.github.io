@@ -69,7 +69,7 @@ jobs:
           git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'blog/posts/*.md' | while read -r f; do
             slug=$(basename "$f" .md)
             if ! grep -qE '^draft:[[:space:]]*true' "$f"; then
-              url="https://rishikulshreshtha.github.io/writing/$slug"
+              url="https://rishikulshreshtha.com/writing/$slug"
               echo "Archiving $url"
               curl -fsS -m 60 "https://web.archive.org/save/$url" -o /dev/null || echo "Wayback save failed for $url"
             fi

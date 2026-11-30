@@ -4,7 +4,7 @@
 
 <Seo
   title="Accessibility Statement — Rishi Kulshreshtha"
-  description="Accessibility conformance statement for rishikulshreshtha.github.io — target level, known limitations, third-party services, and how to report an issue."
+  description="Accessibility conformance statement for rishikulshreshtha.com — target level, known limitations, third-party services, and how to report an issue."
   path="/accessibility-statement"
 />
 

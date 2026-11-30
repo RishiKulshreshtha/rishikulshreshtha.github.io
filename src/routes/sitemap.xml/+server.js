@@ -1,6 +1,6 @@
 export const prerender = true;
 
-const SITE_URL = 'https://rishikulshreshtha.github.io';
+const SITE_URL = 'https://rishikulshreshtha.com';
 
 const staticRoutes = [
   { path: '/', changefreq: 'monthly', priority: '1.0' },
